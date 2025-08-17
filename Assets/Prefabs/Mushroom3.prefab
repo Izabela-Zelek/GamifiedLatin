@@ -1,0 +1,210 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &5060596682828956986
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 100000, guid: 0c421294d0b14104aa75c717f70cd953, type: 3}
+      propertyPath: m_Name
+      value: Mushroom3
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 0c421294d0b14104aa75c717f70cd953, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0c421294d0b14104aa75c717f70cd953, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0c421294d0b14104aa75c717f70cd953, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0c421294d0b14104aa75c717f70cd953, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0c421294d0b14104aa75c717f70cd953, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0c421294d0b14104aa75c717f70cd953, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0c421294d0b14104aa75c717f70cd953, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0c421294d0b14104aa75c717f70cd953, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0c421294d0b14104aa75c717f70cd953, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0c421294d0b14104aa75c717f70cd953, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0c421294d0b14104aa75c717f70cd953, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: 3300000, guid: 0c421294d0b14104aa75c717f70cd953, type: 3}
+    - {fileID: 2300000, guid: 0c421294d0b14104aa75c717f70cd953, type: 3}
+  m_SourcePrefab: {fileID: 100100000, guid: 0c421294d0b14104aa75c717f70cd953, type: 3}
+--- !u!1 &5060596682829054874 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 100000, guid: 0c421294d0b14104aa75c717f70cd953, type: 3}
+  m_PrefabInstance: {fileID: 5060596682828956986}
+  m_PrefabAsset: {fileID: 0}
+--- !u!205 &3345295848150363885
+LODGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5060596682829054874}
+  serializedVersion: 2
+  m_LocalReferencePoint: {x: 0.0397799, y: 0.21177304, z: -0.0021493435}
+  m_Size: 0.46604657
+  m_FadeMode: 0
+  m_AnimateCrossFading: 0
+  m_LastLODIsBillboard: 0
+  m_LODs:
+  - screenRelativeHeight: 0.0014952923
+    fadeTransitionWidth: 0
+    renderers:
+    - renderer: {fileID: 7581198123461998034}
+  m_Enabled: 1
+--- !u!4 &5060596682829094842 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400000, guid: 0c421294d0b14104aa75c717f70cd953, type: 3}
+  m_PrefabInstance: {fileID: 5060596682828956986}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &7581198123463896498
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 5060596682829094842}
+    m_Modifications:
+    - target: {fileID: 100000, guid: 0c421294d0b14104aa75c717f70cd953, type: 3}
+      propertyPath: m_Name
+      value: Mushroom3
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 0c421294d0b14104aa75c717f70cd953, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0c421294d0b14104aa75c717f70cd953, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0c421294d0b14104aa75c717f70cd953, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0c421294d0b14104aa75c717f70cd953, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0c421294d0b14104aa75c717f70cd953, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0c421294d0b14104aa75c717f70cd953, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0c421294d0b14104aa75c717f70cd953, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0c421294d0b14104aa75c717f70cd953, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0c421294d0b14104aa75c717f70cd953, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0c421294d0b14104aa75c717f70cd953, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0c421294d0b14104aa75c717f70cd953, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 0c421294d0b14104aa75c717f70cd953, type: 3}
+--- !u!23 &7581198123461998034 stripped
+MeshRenderer:
+  m_CorrespondingSourceObject: {fileID: 2300000, guid: 0c421294d0b14104aa75c717f70cd953, type: 3}
+  m_PrefabInstance: {fileID: 7581198123463896498}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &7581198123463994130 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 100000, guid: 0c421294d0b14104aa75c717f70cd953, type: 3}
+  m_PrefabInstance: {fileID: 7581198123463896498}
+  m_PrefabAsset: {fileID: 0}
+--- !u!64 &8883512924713664122
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7581198123463994130}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 4
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: 0c421294d0b14104aa75c717f70cd953, type: 3}
+--- !u!114 &5017308692799918301
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7581198123463994130}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72e52f94473015e41a65bc6ed115afb6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  latinName: Fungus ruber
+--- !u!114 &7838639928021483693
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7581198123463994130}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 000d5444473dad946b522d03597592a3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  itemScriptableObject: {fileID: 11400000, guid: 65c7fb8a557986d478cb30ace100db9b, type: 2}
+--- !u!114 &8071257247009601575
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7581198123463994130}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9590a3d4c0293c0418b51f7c69db412e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  itemScriptableObject: {fileID: 11400000, guid: 65c7fb8a557986d478cb30ace100db9b, type: 2}
